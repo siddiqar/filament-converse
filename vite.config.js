@@ -1,0 +1,18 @@
+import { defineConfig } from 'vite';
+import vue from '@vitejs/plugin-vue';
+
+export default defineConfig({
+    plugins: [vue()],
+    define: {
+        'process.env.NODE_ENV': JSON.stringify('production'),
+    },
+    build: {
+        outDir: 'resources/dist',
+        emptyOutDir: true,
+        lib: {
+            entry: 'resources/js/index.js',
+            formats: ['es'],
+            fileName: 'filament-converse',
+        },
+    },
+});

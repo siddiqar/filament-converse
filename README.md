@@ -9,19 +9,6 @@ Filament UI and Vue island for Laravel Converse web chat
 
 ## Installation
 
-This package is published as a private GitHub repository. Register it as a VCS repository, then require it:
-
-```json
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "git@github.com:siddiqar/filament-converse.git"
-        }
-    ]
-}
-```
-
 ```bash
 composer require siddiqar/filament-converse
 ```
